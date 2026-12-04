@@ -1,0 +1,6 @@
+# App MILPA (modo "Cálculo local")
+streamlit>=1.41
+pandas
+altair
+python-dotenv
+pytest

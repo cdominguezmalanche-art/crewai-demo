@@ -1,0 +1,3 @@
+# Modo opcional "Agentes CrewAI" (mismo Crew del notebook de la Fase 3)
+-r requirements.txt
+crewai[anthropic]==1.15.39
