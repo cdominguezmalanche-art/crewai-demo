@@ -34,6 +34,12 @@ normativo, escenarios financieros y síntesis educativa.
 3. Abre `MILPA_Agentes.ipynb`, selecciona el entorno `.venv` como kernel y
    ejecuta todas las celdas.
 
+## App web (Fase 4)
+
+La carpeta `milpa_app/` contiene la interfaz de MILPA en Streamlit, basada en el
+prototipo de Stitch. Usa las mismas funciones de cálculo y el mismo Crew de este
+notebook. Para correrla, sigue las instrucciones de `milpa_app/README.md`.
+
 ## Notas
 
 - Los datos del caso de prueba son ficticios.
